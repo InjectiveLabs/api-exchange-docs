@@ -1,14 +1,14 @@
 # FAQ
 
 ## 1. What are the trading fees on Injective?
-	Trading fees differ per market and are defined through [governance](https://hub.injective.network/governance) for both maker and taker orders. The fees can also be reduced based on your [tier](https://injective.exchange/fee-discounts) which is determined based on your staked INJ and 30-day trailing fees.
+	Trading fees differ per market and are defined through [governance](https://injective.com/one/governance) for both maker and taker orders. The fees can also be reduced based on your [tier](https://helixapp.com/fee-discounts) which is determined based on your staked INJ and 30-day trailing fees.
 
 	Note that if you place trades through the API, you will only pay 60% of the trading fees regardless if your order is filled as a maker or taker. In every exchange-related message you can set recipient_fee to your own address in order to collect 40% of the trading fees. On the DEX UI, recipient_fee is set to the relayer's address which acts as a source of revenue but on the API you can set this field to any address of your choosing, including your own.
 
 	The DEX UI will also show you the full fees but if you have placed a trade through the API you would have paid only 60% of those fees.
 
 ## 2. What are the gas fees on Injective?
-	If you place trades through the UI on one of the available [relayers](https://hub.injective.network/trade) you can experience gas-less trading, if you place trades from the API you will pay gas fees in INJ but they will be very low at an average of 0.00005 INJ per message. Note that the INJ to pay for gas must be in the bank balance (wallet) and not the subaccount (trading account).
+	If you place trades through the UI of one of the [trading apps on Injective](https://injective.com/one/ecosystem) you can experience gas-less trading, if you place trades from the API you will pay gas fees in INJ but they will be very low at an average of 0.00005 INJ per message. Note that the INJ to pay for gas must be in the bank balance (wallet) and not the subaccount (trading account).
 	
 ## 3. How can I calculate the gas fees in INJ?
 	The minimum gas price currently accepted by nodes is 160000000. In order to find the exact INJ amount paid you multiply the gas wanted by the minimum gas price and divide by 1e18 (because INJ token has 18 decimals). For instance, if gas wanted is 104519 then you would calculate it as follows:
